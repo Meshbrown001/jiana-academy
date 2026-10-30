@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Jiana Academy</title>
+    <link rel="icon" href="images/badge.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-page">
+
+    <!-- Top bar: badge + school name, menu, student, logout -->
+    <header class="dash-topbar">
+        <a href="index.html" class="brand">
+            <img src="images/badge.png" alt="Jiana Academy badge" class="brand-badge">
+            <span class="brand-name">Jiana Academy</span>
+        </a>
+
+        <div class="dash-actions">
+            <!-- The dropdown menu -->
+            <div class="dropdown" id="menu">
+                <button class="dropdown-toggle" id="menu-button" aria-haspopup="true" aria-expanded="false">
+                    Menu <span class="caret">&#9662;</span>
+                </button>
+                <ul class="dropdown-list" id="menu-list" role="menu">
+                    <li><button role="menuitem" data-panel="school">School Information</button></li>
+                    <li><button role="menuitem" data-panel="profile">My Profile</button></li>
+                </ul>
+            </div>
+
+            <span class="user-chip" id="user-chip">...</span>
+            <button class="btn btn-outline btn-small" id="logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <!-- Welcome banner -->
+    <section class="welcome" style="background-image: url('images/students.png');">
+        <div class="welcome-shade"></div>
+        <div class="welcome-content">
+            <p class="welcome-label">Member Dashboard</p>
+            <h1>Welcome, <span id="welcome-name">...</span></h1>
+            <p class="welcome-sub">Admission number: <strong id="welcome-number">...</strong></p>
+        </div>
+    </section>
+
+    <!-- Content area: one panel is shown at a time -->
+    <main class="dash-content">
+
+        <!-- Shown first -->
+        <div class="panel" id="panel-start">
+            <h2>Where would you like to go?</h2>
+            <p>Open the <strong>Menu</strong> at the top and choose <em>School Information</em> or <em>My Profile</em>.</p>
+        </div>
+
+        <!-- School information -->
+        <div class="panel" id="panel-school" hidden>
+            <h2>School Information</h2>
+            <dl class="info-list">
+                <dt>Name</dt>      <dd data-school="name">-</dd>
+                <dt>Motto</dt>     <dd data-school="motto">-</dd>
+                <dt>Vision</dt>    <dd data-school="vision">-</dd>
+                <dt>Location</dt>  <dd data-school="location">-</dd>
+                <dt>Phone</dt>     <dd data-school="phone">-</dd>
+                <dt>Email</dt>     <dd data-school="email">-</dd>
+                <dt>About</dt>     <dd data-school="about">-</dd>
+            </dl>
+        </div>
+
+        <!-- My profile -->
+        <div class="panel" id="panel-profile" hidden>
+            <h2>My Profile</h2>
+            <dl class="info-list">
+                <dt>Full name</dt>         <dd data-profile="full_name">-</dd>
+                <dt>Admission number</dt>  <dd data-profile="admission_number">-</dd>
+                <dt>Age</dt>               <dd data-profile="age">-</dd>
+                <dt>Date of birth</dt>     <dd data-profile="date_of_birth">-</dd>
+                <dt>Date joined</dt>       <dd data-profile="date_joined">-</dd>
+            </dl>
+            <p class="panel-note" id="profile-note"></p>
+        </div>
+
+        <p class="form-error" id="dash-error"></p>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+   
+</body>
+</html>

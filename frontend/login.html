@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Jiana Academy</title>
+    <link rel="icon" href="images/badge.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <!-- Left: picture panel -->
+    <aside class="auth-visual" style="background-image: url('images/campus.png');">
+        <div class="auth-visual-shade"></div>
+        <div class="auth-visual-content">
+            <img src="images/badge.png" alt="Jiana Academy badge" class="auth-badge">
+            <h2>Welcome back</h2>
+            <p>Log in with your admission number to open your student dashboard.</p>
+        </div>
+    </aside>
+
+    <!-- Right: the form -->
+    <main class="auth-panel">
+        <a href="index.html" class="auth-back">&larr; Back to home</a>
+
+        <h1 class="auth-title">Student Login</h1>
+        <p class="auth-subtitle">Enter your admission number and password.</p>
+
+        <form id="login-form" novalidate>
+            <div class="field">
+                <label for="username">Admission number</label>
+                <input type="text" id="username" placeholder="e.g. JA-2026-0001" autocomplete="username">
+                <p class="field-error" data-error-for="username"></p>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Your password" autocomplete="current-password">
+                <p class="field-error" data-error-for="password"></p>
+            </div>
+
+            <p class="form-error" id="form-error"></p>
+
+            <button type="submit" class="btn btn-gold btn-block" id="login-btn">Log in</button>
+        </form>
+
+        <p class="auth-switch">New student? <a href="register.html">Register here</a></p>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

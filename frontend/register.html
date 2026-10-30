@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Jiana Academy</title>
+    <link rel="icon" href="images/badge.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <!-- Left: picture panel -->
+    <aside class="auth-visual" style="background-image: url('images/gate.png');">
+        <div class="auth-visual-shade"></div>
+        <div class="auth-visual-content">
+            <img src="images/badge.png" alt="Jiana Academy badge" class="auth-badge">
+            <h2>Begin your journey with us</h2>
+            <p>Register once. You will receive an admission number to use every time you log in.</p>
+        </div>
+    </aside>
+
+    <!-- Right: the form -->
+    <main class="auth-panel">
+        <a href="index.html" class="auth-back">&larr; Back to home</a>
+
+        <!-- Shown first: the registration form -->
+        <div id="register-box">
+            <h1 class="auth-title">Student Registration</h1>
+            <p class="auth-subtitle">Fill in your details below.</p>
+
+            <form id="register-form" novalidate>
+                <div class="field">
+                    <label for="full_name">Full name</label>
+                    <input type="text" id="full_name" placeholder="e.g. Jeremy Kamau" autocomplete="name">
+                    <p class="field-error" data-error-for="full_name"></p>
+                </div>
+
+                <div class="field">
+                    <label for="date_of_birth">Date of birth</label>
+                    <input type="date" id="date_of_birth">
+                    <p class="field-error" data-error-for="date_of_birth"></p>
+                </div>
+
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="At least 8 characters" autocomplete="new-password">
+                    <p class="field-error" data-error-for="password"></p>
+                </div>
+
+                <div class="field">
+                    <label for="confirm_password">Confirm password</label>
+                    <input type="password" id="confirm_password" placeholder="Type it again" autocomplete="new-password">
+                    <p class="field-error" data-error-for="confirm_password"></p>
+                </div>
+
+                <p class="form-error" id="form-error"></p>
+
+                <button type="submit" class="btn btn-gold btn-block" id="register-btn">Register</button>
+            </form>
+
+            <p class="auth-switch">Already registered? <a href="login.html">Log in</a></p>
+        </div>
+
+        <!-- Shown after success: the admission number -->
+        <div id="success-box" class="success-box" hidden>
+            <div class="success-icon">&#10003;</div>
+            <h1 class="auth-title">Registration successful</h1>
+            <p class="auth-subtitle">Welcome, <strong id="success-name"></strong>.</p>
+            <p class="success-label">Your admission number is</p>
+            <p class="admission-number" id="success-number"></p>
+            <p class="success-note">Write it down. You will use it as your username to log in.</p>
+            <a href="login.html" class="btn btn-gold btn-block" id="go-login">Go to login</a>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

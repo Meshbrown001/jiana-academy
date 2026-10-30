@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiana Academy</title>
+    <link rel="icon" href="images/badge.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Top bar: badge + school name on the left, buttons on the right -->
+    <header class="topbar">
+        <a href="index.html" class="brand">
+            <img src="images/badge.png" alt="Jiana Academy badge" class="brand-badge">
+            <span class="brand-name" data-field="name">Jiana Academy</span>
+        </a>
+        <nav class="topbar-actions">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-gold">Register</a>
+        </nav>
+    </header>
+
+    <!-- Hero with slideshow -->
+    <section class="hero">
+        <div class="slides">
+            <img src="images/students.png" alt="Jiana Academy students" class="slide active" style="object-position: 30% 40%;">
+            
+                  </div>
+        <div class="hero-shade"></div>
+
+        <div class="hero-content">
+            <p class="hero-welcome">Welcome to</p>
+            <h1 class="hero-title" data-field="name">Jiana Academy</h1>
+            <div class="ornament"><span></span><i>&#9733;</i><span></span></div>
+            <p class="hero-motto" data-field="motto">Curious Minds, Courageous Hearts</p>
+        </div>
+
+        <div class="slide-dots"></div>
+    </section>
+
+    <!-- Vision -->
+    <section class="vision">
+        <p class="section-label">Our Vision</p>
+        <blockquote class="vision-text">
+            <span class="quote-mark">&ldquo;</span>
+            <span data-field="vision">Moving beyond rote memorization to foster analytical problem solvers</span>
+            <span class="quote-mark">&rdquo;</span>
+        </blockquote>
+    </section>
+
+
+    <!-- About -->
+    <section class="about">
+        <img src="images/badge.png" alt="" class="about-badge">
+        <p class="section-label">About Us</p>
+        <p class="about-text" data-field="about"></p>
+    </section>
+
+    <!-- Footer with contacts -->
+    <footer class="footer">
+        <div class="footer-item">
+            <span class="footer-label">Location</span>
+            <span data-field="location">Nairobi, Kenya</span>
+        </div>
+        <div class="footer-item">
+            <span class="footer-label">Phone</span>
+            <span data-field="phone">0116516580</span>
+        </div>
+        <div class="footer-item">
+            <span class="footer-label">Email</span>
+            <span data-field="email">info@jianaacademy.ac.ke</span>
+        </div>
+        <p class="footer-note" id="api-status"></p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>
