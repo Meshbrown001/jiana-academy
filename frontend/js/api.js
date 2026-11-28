@@ -2,7 +2,11 @@
 // Every page loads this file first. If the backend address ever changes,
 // this is the only line you need to edit.
 
-const API_BASE = "http://127.0.0.1:8000/api";
+// Use the local backend during development, the live backend once deployed
+const API_BASE =
+    (location.hostname === "127.0.0.1" || location.hostname === "localhost")
+        ? "http://127.0.0.1:8000/api"
+        : "https://bjianaacademy.onrender.com/api";
 
 // Send a GET request and return the parsed JSON.
 // Throws an error if Django replies with a failure status (400, 401, 404, 500...).
